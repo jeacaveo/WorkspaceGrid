@@ -70,6 +70,23 @@ If the file is missing or invalid, WorkspaceGrid falls back to 2×2. Delete the 
 
 Upstream DLL project: [Ciantic/VirtualDesktopAccessor](https://github.com/Ciantic/VirtualDesktopAccessor). If you redistribute its DLL, include its applicable license and copyright notices.
 
+## Installation
+
+1. Download the latest portable ZIP from GitHub Releases.
+2. Extract it to a folder of your choice.
+3. Run `WorkspaceGrid.exe`.
+
+No installation or .NET runtime setup is required.
+
+WorkspaceGrid runs in the system tray.
+Right-click its icon to change layouts or exit.
+
+**Compatibility:** Tested on Windows 11 26H2
+(Build 26300.10251). Other builds are unverified.
+
+**Note:** Windows SmartScreen may display a warning
+because the executable is not code-signed.
+
 ## Build from source
 
 From the repository root, using PowerShell on Windows:
@@ -85,6 +102,20 @@ dotnet publish src/WorkspaceGrid/WorkspaceGrid.csproj -c Release -r win-x64 --se
 ```
 
 The output is under `dist/`. Copy a **verified compatible** `VirtualDesktopAccessor.dll` alongside `WorkspaceGrid.exe`, then launch the executable. The .NET runtime is bundled in the self-contained publish, but the virtual desktop DLL remains a separate native dependency.
+
+## Creating a Release
+
+1. Publish the application using the command above.
+2. Package the executable and required runtime files.
+3. Include VirtualDesktopAccessor.dll and its license notice.
+4. Include LICENSE and README.md.
+5. Create a versioned ZIP.
+6. Create a GitHub Release with the matching version tag.
+7. Upload the ZIP and mark the release as a pre-release.
+
+Example:
+- Tag: v0.1.0-beta
+- Asset: WorkspaceGrid-v0.1.0-beta-win-x64.zip
 
 ## Exit
 
