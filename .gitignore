@@ -1,0 +1,40 @@
+# Build outputs
+**/bin/
+**/obj/
+**/TestResults/
+**/artifacts/
+/dist/
+/publish/
+
+# Visual Studio / editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+_ReSharper*/
+*.DotSettings.user
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.dmp
+*.mdmp
+*.cache
+
+# Local settings and secrets
+settings.local.json
+.env
+.env.*
+!.env.example
+
+# Downloaded native desktop integration library
+**/VirtualDesktopAccessor.dll
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
